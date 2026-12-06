@@ -44,7 +44,7 @@ Marketing investment increased substantially during the scaling period, but reve
 | KPI / Metric | Baseline | Scaling | Change |
 | :--- | ---: | ---: | ---: |
 | Total Ad Spend | $199,237 | $703,530 | +253% |
-| Net Sales | $921,337 | $1,137,173 | +23% |
+| Net Sales | $921,337 | $1,137,182 | +23% |
 | Total COGS | $305,685 | $389,457 | +27% |
 | Gross Profit | $615,652 | $747,716 | +21% |
 | Marketing Profit | $416,415 | $44,186 | -89% |
@@ -52,7 +52,7 @@ Marketing investment increased substantially during the scaling period, but reve
 | MER | 4.62x | 1.62x | -65% |
 | ROAS | 4.37x | 1.69x | -61% |
 | Attribution Match Rate | 94% | 101% | +7 percentage points |
-| Checkout Discounts | — | $36,000 | — |
+| Checkout Discounts | — | $35,995 | — |
 | Checkout Discount Rate | — | 3.07% | — |
 
 *Notes: 
@@ -257,7 +257,7 @@ This analysis identifies a deterioration in observed sales efficiency; it does n
 | KPI | Baseline | Scaling | Change |
 | -------------- | -------: | ---------: | -----: |
 | Total Ad Spend | $199,237 | $703,530 | +253% |
-| Net Sales | $921,337 | $1,137,173 | +23% |
+| Net Sales | $921,337 | $1,137,182 | +23% |
 | Blended MER | 4.62x | 1.62x | -65% |
 | Blended ROAS | 4.37x | 1.69x | -61% |
 
