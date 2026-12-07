@@ -645,3 +645,12 @@ Marketing Profit (Gross Profit After Ad Spend) declined approximately 89.4%, fro
 The recommendation is to hold back from further aggressive scaling and reassess the current level of marketing investment. Campaign-level contribution analysis and incrementality testing can then help guide future budget allocation. The period comparison is descriptive and does not isolate the causal impact of marketing spend.
 
 **The key takeaway:** Sustainable growth requires evaluating not only revenue and platform-reported returns, but also marketing efficiency, return on ad spend, and marketing profit (the profit remaining after order-related costs and advertising)—and whether additional investment generates sufficient incremental value.
+
+---
+
+## Data Warehouse Migration (dbt Core + Snowflake)
+
+A production data warehouse migration with **dbt Core** and **Snowflake** has also been modeled for this project and can be found at [**Ecommerce Analytics Engineering Pipeline (dbt + Snowflake)**](https://github.com/alejandra-badia/ecommerce-analytics-dbt-snowflake).
+
+* **Upstream Modeling & Quality Gates:** Moves all cleaning, channel attribution, and Kimball dimensional modeling out of Power Query and into version-controlled dbt SQL models (`staging` → `intermediate` → `marts`) backed by **95 automated data tests** and least-privilege Snowflake RBAC.
+* **Zero-Regression BI Cutover:** Re-points this exact Power BI semantic model to Snowflake's `DEV_MARTS` layer in **Import Mode**—retaining 100% of existing DAX measures, relationships, and report pages.
